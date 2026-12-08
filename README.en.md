@@ -18,8 +18,8 @@ of the game. At the end, the result is recorded automatically and the model lear
 
 1. Download `PredictionRL-Setup-x.y.z.exe` from the [Releases](../../releases/latest).
 2. Run it. Windows may show **"Windows protected your PC"**: the app isn't code-signed (a certificate costs money,
-   like for many free tools, BakkesMod included). Click **More info → Run anyway**. Every version is built automatically by GitHub
-   and published with its SHA-256 checksum (`.sha256`, next to the installer) so you can verify your download.
+   like for many free tools, BakkesMod included). Click **More info → Run anyway**. Every installer comes with its SHA-256
+   checksum (`.sha256`) and is signed by the publisher (`.sig`): the installed program refuses any update without that signature.
 3. That's it. Like BakkesMod, **launch Prédiction RL before playing** (desktop shortcut or Start menu): its icon
    appears next to the clock, it waits for Rocket League in the background and updates itself (when the game is
    closed). It can also start with Windows (right-click the icon).
@@ -32,9 +32,10 @@ Launch Prédiction RL, then a match: nothing else to do.
 
 | | |
 |---|---|
-| **Icon next to the clock** | click: menu; right-click: web page, start with Windows, help, copy diagnostics, quit. The tooltip shows whether the game is detected. Windows 11 first hides it under the "^" arrow: drag it to the taskbar to keep it visible |
-| **Overlay** | live probability, score, pre-match probability and curve, top left during matches |
-| **F2** (F3 if BakkesMod is installed) | menu: match details (players, form of the day, why), settings, models, updates, language |
+| **Icon next to the clock** | click: menu; right-click: start with Windows, help, copy diagnostics, quit. The tooltip shows whether the game is detected. Windows 11 first hides it under the "^" arrow: drag it to the taskbar to keep it visible |
+| **Overlay** | a ring with the live probability during matches and, under it, the reason for its latest move (shot, save, demo, scoring chance, last minute). It goes in one of the 9 screen zones (“Place” button in the menu) |
+| **Notifications** | a capsule at the top left that fades by itself: launch, update found, ready, installed |
+| **F2** (F3 if BakkesMod is installed) | menu in Rocket League colors: match details (players, form of the day, why), overlay, settings, updates, language |
 | **Ctrl+Shift+O** | hide / show the overlay |
 
 **Display mode**: the overlay and the menu show in **windowed** or **borderless** mode. In *exclusive* fullscreen,
@@ -42,7 +43,6 @@ Windows doesn't let any window show on top of the game: use the Steam overlay in
 (**Shift+Tab** → web browser → `127.0.0.1:8765/overlay` → pin the window), which shows in game.
 
 Only **ranked** games (1v1, 2v2, 3v3) are followed: predicted, shown and recorded. Nothing shows in unranked games.
-**My stats** (menu): win rate, streaks, MMR history, prediction accuracy, frequent teammates.
 
 ## How reliable is it?
 
@@ -52,6 +52,9 @@ Honestly:
   the same level, and only the form of the day, games in a row, your personal bias and the time of day make a
   difference. So the pre-match stays close to 50% and barely beats chance: it's a starting point.
 - **During the match**, the live probability (score + time left) is clearly more accurate than the pre-match one.
+  It also reacts to scoring chances: on a shot or a ball hit towards goal, it moves for a few seconds, then goes back
+  if nothing happens. During a real scoring chance, the number in the ring blends in the chance of scoring within 3 seconds:
+  at that moment it is no longer strictly a chance of winning.
 - Rocket League is very random: at 70%, you still lose 3 times out of 10.
 
 ## Privacy
