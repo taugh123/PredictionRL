@@ -1,12 +1,12 @@
 <p align="center"><img src="assets/icone.png" width="96" alt=""></p>
 
-# Prédiction RL
+# Prediction RL
 
 [Français](README.md) · **English**
 
 **Your chance to win, live, in Rocket League.** Free, no account, no ads.
 
-When each ranked match kicks off, Prédiction RL reads who is in the match and computes your chance of winning
+When each ranked match kicks off, Prediction RL reads who is in the match and computes your chance of winning
 from your history (your form of the day, and that of the players you already met today). During the match, the probability moves with the score and the clock, shown on top
 of the game. At the end, the result is recorded automatically and the model learns from your games.
 
@@ -20,7 +20,7 @@ of the game. At the end, the result is recorded automatically and the model lear
 2. Run it. Windows may show **"Windows protected your PC"**: the app isn't code-signed (a certificate costs money,
    like for many free tools, BakkesMod included). Click **More info → Run anyway**. Every installer comes with its SHA-256
    checksum (`.sha256`) and is signed by the publisher (`.sig`): the installed program refuses any update without that signature.
-3. That's it. Like BakkesMod, **launch Prédiction RL before playing** (desktop shortcut or Start menu): its icon
+3. That's it. Like BakkesMod, **launch Prediction RL before playing** (desktop shortcut or Start menu): its icon
    appears next to the clock, it waits for Rocket League in the background and updates itself (when the game is
    closed). It can also start with Windows (right-click the icon).
 
@@ -28,7 +28,7 @@ On first launch it enables the game's Stats API (if Rocket League was already op
 
 ## How to use
 
-Launch Prédiction RL, then a match: nothing else to do.
+Launch Prediction RL, then a match: nothing else to do.
 
 | | |
 |---|---|
@@ -71,7 +71,7 @@ telemetry.
   Rocket League.
 - **Report a problem**: right-click the icon → "Copy diagnostics", then open an
   [issue](../../issues/new/choose) and paste it.
-- **Uninstall**: Windows Settings → Apps → Prédiction RL. Your data stays in `%APPDATA%\PredictionRL` (delete the
+- **Uninstall**: Windows Settings → Apps → Prediction RL. Your data stays in `%APPDATA%\PredictionRL` (delete the
   folder to erase everything).
 
 ## License

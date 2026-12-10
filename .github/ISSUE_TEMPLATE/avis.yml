@@ -1,5 +1,5 @@
 name: Donner un avis
-description: Ton avis sur Prédiction RL (relu avant d'apparaître sur le site)
+description: Ton avis sur Prediction RL (relu avant d'apparaître sur le site)
 title: "Avis"
 labels: ["avis"]
 body:

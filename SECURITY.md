@@ -2,11 +2,11 @@
 
 ## Signaler une faille / Reporting a vulnerability
 
-Si tu penses avoir trouvé une faille de sécurité dans Prédiction RL, **ne la publie pas dans un ticket public**.
+Si tu penses avoir trouvé une faille de sécurité dans Prediction RL, **ne la publie pas dans un ticket public**.
 Utilise le [formulaire de signalement privé](https://github.com/taugh123/PredictionRL/security/advisories/new) :
 seul le mainteneur le voit. Décris ce que tu as observé, la version concernée et, si possible, comment le reproduire.
 
-If you think you found a security vulnerability in Prédiction RL, **do not post it in a public issue**.
+If you think you found a security vulnerability in Prediction RL, **do not post it in a public issue**.
 Use the [private reporting form](https://github.com/taugh123/PredictionRL/security/advisories/new): only the maintainer can see it.
 Describe what you observed, the affected version and, if possible, how to reproduce it.
 

@@ -1,12 +1,12 @@
 <p align="center"><img src="assets/icone.png" width="96" alt=""></p>
 
-# Prédiction RL
+# Prediction RL
 
 **Français** · [English](README.en.md)
 
 **Ta probabilité de gagner, en direct, dans Rocket League.** Gratuit, sans compte, sans publicité.
 
-Au coup d'envoi de chaque partie classée, Prédiction RL lit les joueurs du match et calcule ta chance de victoire
+Au coup d'envoi de chaque partie classée, Prediction RL lit les joueurs du match et calcule ta chance de victoire
 à partir de ton historique (ta forme du jour, et celle des joueurs déjà croisés aujourd'hui). Pendant le match, la proba évolue avec le score et le chrono, affichée par-dessus le
 jeu. À la fin, le résultat est noté tout seul et le modèle apprend de tes games.
 
@@ -21,7 +21,7 @@ jeu. À la fin, le résultat est noté tout seul et le modèle apprend de tes ga
    (un certificat coûte de l'argent, comme pour beaucoup d'outils gratuits, BakkesMod compris). Clique sur
    **Informations complémentaires → Exécuter quand même**. Chaque installateur est fourni avec son empreinte SHA-256
    (`.sha256`) et signé par l'éditeur (`.sig`) : le programme installé refuse toute mise à jour qui ne porte pas cette signature.
-3. C'est tout. Comme BakkesMod, **lance Prédiction RL avant de jouer** (raccourci sur le Bureau ou menu
+3. C'est tout. Comme BakkesMod, **lance Prediction RL avant de jouer** (raccourci sur le Bureau ou menu
    Démarrer) : son icône apparaît à côté de l'horloge, il attend Rocket League en fond et se met à jour tout seul
    (quand le jeu est fermé). Il peut aussi démarrer avec Windows (clic droit sur l'icône).
 
@@ -29,7 +29,7 @@ Au premier lancement, il active la Stats API du jeu (si Rocket League était ouv
 
 ## Utilisation
 
-Lance Prédiction RL, puis une partie : rien d'autre à faire.
+Lance Prediction RL, puis une partie : rien d'autre à faire.
 
 | | |
 |---|---|
@@ -75,7 +75,7 @@ ailleurs qu'à GitHub (vérification des mises à jour). Pas de compte, pas de t
   relance Rocket League.
 - **Signaler un problème** : clic droit sur l'icône → « Copier le diagnostic », puis ouvre un
   [ticket](../../issues/new/choose) et colle-le.
-- **Désinstaller** : Paramètres Windows → Applications → Prédiction RL. Tes données restent dans
+- **Désinstaller** : Paramètres Windows → Applications → Prediction RL. Tes données restent dans
   `%APPDATA%\PredictionRL` (supprime le dossier pour tout effacer).
 
 ## Licence
