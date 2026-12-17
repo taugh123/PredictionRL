@@ -1,4 +1,4 @@
-# Annonce chaque nouvelle version dans #annonces du Discord de la communauté.
+# Annonce chaque nouvelle version dans #announcements du Discord de la communauté.
 # Ce fichier vit dans le dépôt PUBLIC (.github/workflows/) : les minutes de GitHub Actions y sont gratuites. Sa source est
 # outils/publique/annonce-discord.yml du dépôt privé ; le script qu'il lance (.github/scripts/annoncer_discord.py) est
 # recopié dans ce dépôt par la publication de chaque release. Secret : DISCORD_ANNONCES_WEBHOOK. Variables facultatives :
@@ -22,6 +22,12 @@ jobs:
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.12"
+      # Le script vit hors du dossier des workflows : le droit « repo » suffirait pour le remplacer, puis pour le faire tourner avec
+      # le secret du webhook. Son empreinte est écrite ICI (audit de décembre 2026, F-05 point 1) : la changer demande le droit
+      # « workflow ». Changer outils/annoncer_discord.py impose donc de recopier ce fichier dans le dépôt public avant la release
+      # (tests/test_depots.py vérifie que l'empreinte suit le script).
+      - name: Le script est celui du projet
+        run: echo "12ed13bed25300ee5a63a087721569b9392ff572686b98b171e27e8840c58125  .github/scripts/annoncer_discord.py" | sha256sum --check --strict
       # le texte de la release passe par l'environnement, jamais collé dans la commande
       - name: Annonce
         env:
