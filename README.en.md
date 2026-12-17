@@ -16,7 +16,9 @@ of the game. At the end, the result is recorded automatically and the model lear
 
 ## Install
 
-1. Download `PredictionRL-Setup-x.y.z.exe` from the [Releases](../../releases/latest).
+1. Download `PredictionRL-Setup-x.y.z.exe` from **[predictionrl.com](https://predictionrl.com)**: the site only serves
+   an installer whose publisher signature has been checked. It is also in the [Releases](../../releases/latest).
+   Never install a Prediction RL received any other way.
 2. Run it. Windows may show **"Windows protected your PC"**: the app isn't code-signed (a certificate costs money,
    like for many free tools, BakkesMod included). Click **More info → Run anyway**. Every installer comes with its SHA-256
    checksum (`.sha256`) and is signed by the publisher (`.sig`): the installed program refuses any update without that signature.
