@@ -16,7 +16,9 @@ jeu. À la fin, le résultat est noté tout seul et le modèle apprend de tes ga
 
 ## Installation
 
-1. Télécharge `PredictionRL-Setup-x.y.z.exe` dans les [Releases](../../releases/latest).
+1. Télécharge `PredictionRL-Setup-x.y.z.exe` depuis **[predictionrl.com](https://predictionrl.com)** : le site ne sert
+   qu'un installateur dont la signature de l'éditeur est vérifiée. Il est aussi dans les [Releases](../../releases/latest).
+   N'installe jamais un Prediction RL reçu par un autre chemin.
 2. Lance-le. Windows peut afficher **« Windows a protégé votre ordinateur »** : le programme n'est pas signé
    (un certificat coûte de l'argent, comme pour beaucoup d'outils gratuits, BakkesMod compris). Clique sur
    **Informations complémentaires → Exécuter quand même**. Chaque installateur est fourni avec son empreinte SHA-256
