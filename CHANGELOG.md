@@ -5,6 +5,58 @@ Chaque version publiée a sa section ici. Elle sert à la fois de notes de versi
 Neutre, en français comme en anglais (ni « tu », ni « vous », ni « you » : un test le garde) et courte : une puce, une ligne.
 La partie anglaise de chaque section vient après la ligne `<!-- en -->`.
 
+## 1.4.0
+
+**Changé**
+- Plus aucun appel à tracker.gg : son contrôle anti-robots refusait le programme.
+- Le nom s'écrit désormais « Prediction RL », sans accent.
+- L'avant-match se calcule sur le PC : même MMR pour tous, forme du jour des joueurs déjà croisés aujourd'hui.
+- Seules les parties classées sont suivies : rien ne s'affiche en partie non classée.
+- Plus de navigateur à télécharger : la mise à jour efface l'ancien (plusieurs centaines de Mo).
+
+**Amélioré**
+- Pendant une occasion de but, le chiffre de l'anneau mêle la victoire et la chance de marquer.
+- Sous l'anneau, davantage de raisons (tir, arrêt, démo, dernière minute) ; la barre de pression est retirée.
+- Moins de fausses alertes d'occasion : environ une de moins par match.
+- Quand un joueur part en cours de match, la probabilité suit les effectifs présents.
+- Un bot resté après le coup d'envoi n'empêche plus la prédiction avant-match.
+- Mises à jour plus sûres : la signature est vérifiée avant le téléchargement, et une version mal signée est ignorée.
+
+**Corrigé**
+- Dans le menu, un joueur pas encore croisé aujourd'hui l'indique, au lieu d'une ligne vide.
+- Un fichier de modèle ou de réglages abîmé ou modifié ne bloque plus la prédiction.
+- L'apprentissage du moteur ne plante plus avec exactement 30 matchs enregistrés.
+- Dans le menu, les modèles ne parlent plus de MMR : seul le nombre de parties notées s'affiche.
+
+**À savoir**
+- Sans MMR, l'avant-match reste proche de 50 % : la probabilité en direct fait le travail.
+
+<!-- en -->
+
+**Changed**
+- No more calls to tracker.gg: its anti-bot check was refusing the program.
+- The name is now written “Prediction RL”, without an accent.
+- The pre-match is calculated on the PC: same MMR for everyone, today's form of the players already met.
+- Only ranked matches are followed: nothing shows in unranked matches.
+- No browser to download any more: the update deletes the old one (several hundred MB).
+
+**Improved**
+- During a scoring chance, the ring figure blends the win chance and the chance to score.
+- Under the ring, more reasons (shot, save, demo, last minute); the pressure bar is removed.
+- Fewer false chance alerts: about one less per match.
+- When a player leaves mid-match, the probability follows the players still present.
+- A bot left after kick-off no longer blocks the pre-match prediction.
+- Safer updates: the signature is checked before downloading, and a badly signed version is skipped.
+
+**Fixed**
+- In the menu, a player not met yet today is now labelled as such, instead of an empty line.
+- A damaged or edited model or settings file no longer blocks the prediction.
+- The engine training no longer crashes with exactly 30 recorded matches.
+- In the menu, the models no longer mention MMR: only the number of recorded matches is shown.
+
+**Good to know**
+- Without MMR, the pre-match stays close to 50%: the live probability does the work.
+
 ## 1.3.4
 
 **Amélioré**
@@ -180,7 +232,7 @@ La partie anglaise de chaque section vient après la ligne `<!-- en -->`.
 ## 1.2.0
 
 **Amélioré**
-- Mises à jour authentifiées : seules les versions venant bien de Prédiction RL s'installent.
+- Mises à jour authentifiées : seules les versions venant bien de Prediction RL s'installent.
 - Programme reconstruit pour être plus difficile à copier ou à modifier ; rien ne change à l'usage.
 - L'installateur n'indique plus « open source » : le code n'est plus publié depuis la 1.1.2.
 
@@ -190,7 +242,7 @@ La partie anglaise de chaque section vient après la ligne `<!-- en -->`.
 <!-- en -->
 
 **Improved**
-- Verified updates: only versions coming from Prédiction RL are installed.
+- Verified updates: only versions coming from Prediction RL are installed.
 - The app is rebuilt to be harder to copy or modify; nothing changes in use.
 - The installer no longer says "open source": the code has not been published since 1.1.2.
 
