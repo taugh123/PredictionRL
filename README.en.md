@@ -1,64 +1,68 @@
 <p align="center"><img src="assets/icone.png" width="96" alt=""></p>
 
-# Prédiction RL
+# Prediction RL
 
 [Français](README.md) · **English**
 
 **Your chance to win, live, in Rocket League.** Free, no account, no ads.
 
-When each match kicks off, Prédiction RL reads who is in the match, fetches their stats from tracker.gg and
-computes your chance of winning. During the match, the probability moves with the score and the clock, shown on top
+When each ranked match kicks off, Prediction RL reads who is in the match and computes your chance of winning
+from your history (your form of the day, and that of the players you already met today). During the match, the probability moves with the score and the clock, shown on top
 of the game. At the end, the result is recorded automatically and the model learns from your games.
 
-> Unofficial fan project, **not affiliated with Psyonix, Epic Games or Tracker Network**. It uses the game's
+> Unofficial fan project, **not affiliated with Psyonix or Epic Games**. It uses the game's
 > official [Stats API](https://www.rocketleague.com/developer/stats-api): nothing is injected into Rocket League,
 > no risk for your account.
 
 ## Install
 
-1. Download `PredictionRL-Setup-x.y.z.exe` from the [Releases](../../releases/latest).
+1. Download `PredictionRL-Setup-x.y.z.exe` from **[predictionrl.com](https://predictionrl.com)**: the site only serves
+   an installer whose publisher signature has been checked. It is also in the [Releases](../../releases/latest).
+   Never install a Prediction RL received any other way.
 2. Run it. Windows may show **"Windows protected your PC"**: the app isn't code-signed (a certificate costs money,
-   like for many free tools, BakkesMod included). Click **More info → Run anyway**. Every version is built automatically by GitHub
-   and published with its SHA-256 checksum (`.sha256`, next to the installer) so you can verify your download.
-3. That's it. Like BakkesMod, **launch Prédiction RL before playing** (desktop shortcut or Start menu): its icon
+   like for many free tools, BakkesMod included). Click **More info → Run anyway**. Every installer comes with its SHA-256
+   checksum (`.sha256`) and is signed by the publisher (`.sig`): the installed program refuses any update without that signature.
+3. That's it. Like BakkesMod, **launch Prediction RL before playing** (desktop shortcut or Start menu): its icon
    appears next to the clock, it waits for Rocket League in the background and updates itself (when the game is
    closed). It can also start with Windows (right-click the icon).
 
-On first launch it enables the game's Stats API (if Rocket League was already open, restart it once) and downloads
-an invisible Chromium browser (~150 MB) used to read tracker.gg.
+On first launch it enables the game's Stats API (if Rocket League was already open, restart it once).
 
 ## How to use
 
-Launch Prédiction RL, then a match: nothing else to do.
+Launch Prediction RL, then a match: nothing else to do.
 
 | | |
 |---|---|
-| **Icon next to the clock** | click: menu; right-click: web page, start with Windows, help, copy diagnostics, quit. The tooltip shows whether the game is detected. Windows 11 first hides it under the "^" arrow: drag it to the taskbar to keep it visible |
-| **Overlay** | live probability, score, pre-match probability and curve, top left during matches |
-| **F2** (F3 if BakkesMod is installed) | menu: match details (players, ranks, MMR, why), settings, models, updates, language |
+| **Icon next to the clock** | click: menu; right-click: start with Windows, help, copy diagnostics, quit. The tooltip shows whether the game is detected. Windows 11 first hides it under the "^" arrow: drag it to the taskbar to keep it visible |
+| **Overlay** | a ring with the live probability during matches and, under it, the reason for its latest move (shot, save, demo, scoring chance, last minute). It goes in one of the 9 screen zones (“Place” button in the menu) |
+| **Notifications** | a capsule at the top left that fades by itself: launch, update found, ready, installed |
+| **F2** (F3 if BakkesMod is installed) | menu in Rocket League colors: match details (players, form of the day, why), overlay, settings, updates, language |
 | **Ctrl+Shift+O** | hide / show the overlay |
 
 **Display mode**: the overlay and the menu show in **windowed** or **borderless** mode. In *exclusive* fullscreen,
 Windows doesn't let any window show on top of the game: use the Steam overlay instead
 (**Shift+Tab** → web browser → `127.0.0.1:8765/overlay` → pin the window), which shows in game.
 
-Only **ranked** games (1v1, 2v2, 3v3) are recorded and used for training; casual games are predicted for info only.
-**My stats** (menu): win rate, streaks, MMR history, prediction accuracy, frequent teammates.
+Only **ranked** games (1v1, 2v2, 3v3) are followed: predicted, shown and recorded. Nothing shows in unranked games.
 
 ## How reliable is it?
 
 Honestly:
 
-- **Before the match**, the factor that really matters is the **MMR difference**. Each time it trains, the model
-  checks whether other factors (recent form, peak, fatigue, time of day…) help on games it has never seen, and uses
-  them only if they do. It takes a few dozen ranked games per mode.
+- **Before the match**, the app doesn't know the players' MMR (tracker.gg is no longer called): everyone counts as
+  the same level, and only the form of the day, games in a row, your personal bias and the time of day make a
+  difference. So the pre-match stays close to 50% and barely beats chance: it's a starting point.
 - **During the match**, the live probability (score + time left) is clearly more accurate than the pre-match one.
+  It also reacts to scoring chances: on a shot or a ball hit towards goal, it moves for a few seconds, then goes back
+  if nothing happens. During a real scoring chance, the number in the ring blends in the chance of scoring within 3 seconds:
+  at that moment it is no longer strictly a chance of winning.
 - Rocket League is very random: at 70%, you still lose 3 times out of 10.
 
 ## Privacy
 
 Everything stays on your PC (`%APPDATA%\PredictionRL`): history, model, settings. Nothing is sent anywhere except
-requests to tracker.gg (public stats of the players in your match) and to GitHub (update check). No account, no
+to GitHub (update check). No account, no
 telemetry.
 
 ## Common issues
@@ -67,10 +71,9 @@ telemetry.
   `%APPDATA%\PredictionRL\journal.log`.
 - **"Rocket League not detected"** after a game update: the app re-enables the Stats API on its own; restart
   Rocket League.
-- **Prediction failed**: tracker.gg may be slow or temporarily blocking; the live probability still works.
 - **Report a problem**: right-click the icon → "Copy diagnostics", then open an
   [issue](../../issues/new/choose) and paste it.
-- **Uninstall**: Windows Settings → Apps → Prédiction RL. Your data stays in `%APPDATA%\PredictionRL` (delete the
+- **Uninstall**: Windows Settings → Apps → Prediction RL. Your data stays in `%APPDATA%\PredictionRL` (delete the
   folder to erase everything).
 
 ## License

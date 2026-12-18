@@ -30,7 +30,7 @@ body:
     attributes:
       label: Diagnostic
       description: |
-        Clic droit sur l'icône Prédiction RL (à côté de l'horloge) > « Copier le diagnostic », puis colle ici (Ctrl+V).
+        Clic droit sur l'icône Prediction RL (à côté de l'horloge) > « Copier le diagnostic », puis colle ici (Ctrl+V).
         Il ne contient ni pseudo ni détail de tes games.
       render: text
     validations:
