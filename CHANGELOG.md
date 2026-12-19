@@ -5,6 +5,36 @@ Chaque version publiée a sa section ici. Elle sert à la fois de notes de versi
 Neutre, en français comme en anglais (ni « tu », ni « vous », ni « you » : un test le garde) et courte : une puce, une ligne.
 La partie anglaise de chaque section vient après la ligne `<!-- en -->`.
 
+## 1.5.0
+
+**Changé**
+- Nouveau nom : Prediction RL s'appelle désormais Rokka. L'historique et les réglages sont conservés.
+- Nouveau logo : un cercle coupé en deux, la chance d'une équipe et celle de l'autre.
+- L'anneau est coupé de la même façon : une part par équipe, avec le chiffre en blanc au centre.
+- Nouvelles couleurs : violet et rose pour l'équipe du joueur, blanc pour les adversaires, vert d'eau pour ce qui monte.
+- Menu F2 redessiné : chiffre plus grand, vrais interrupteurs, barre partagée entre les deux équipes.
+- Nouvelle police, la même sur tous les PC, livrée avec le programme.
+- La page de l'overlay Steam, les notifications et l'installateur suivent le même dessin.
+
+**Corrigé**
+- Le chiffre sous l'anneau ne contredit plus sa raison : « −1 % Arrêt » s'écrit désormais « Arrêt ».
+- En anglais, les pourcentages s'écrivent « 62% », sans espace.
+
+<!-- en -->
+
+**Changed**
+- New name: Prediction RL is now called Rokka. History and settings are kept.
+- New logo: a circle cut in two, one team's chance and the other's.
+- The ring is cut the same way: one part per team, with the number in white in the middle.
+- New colors: purple and pink for the player's team, white for the opponents, aqua green for what goes up.
+- Redesigned F2 menu: bigger number, real switches, a bar shared between the two teams.
+- New font, the same on every PC, shipped with the program.
+- The Steam overlay page, the notifications and the installer follow the same design.
+
+**Fixed**
+- The number under the ring no longer contradicts its reason: “−1% Save” is now simply “Save”.
+- In English, percentages are written “62%”, without a space.
+
 ## 1.4.0
 
 **Changé**
