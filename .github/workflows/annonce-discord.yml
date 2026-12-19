@@ -27,7 +27,7 @@ jobs:
       # « workflow ». Changer outils/annoncer_discord.py impose donc de recopier ce fichier dans le dépôt public avant la release
       # (tests/test_depots.py vérifie que l'empreinte suit le script).
       - name: Le script est celui du projet
-        run: echo "12ed13bed25300ee5a63a087721569b9392ff572686b98b171e27e8840c58125  .github/scripts/annoncer_discord.py" | sha256sum --check --strict
+        run: echo "63e7e9ccefc87feaa240a21022a0d15203cd2a80d35e29f7a3ef5e0d5da7edb3  .github/scripts/annoncer_discord.py" | sha256sum --check --strict
       # le texte de la release passe par l'environnement, jamais collé dans la commande
       - name: Annonce
         env:
