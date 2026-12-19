@@ -1,12 +1,14 @@
 <p align="center"><img src="assets/icone.png" width="96" alt=""></p>
 
-# Prediction RL
+# Rokka
+
+> Rokka was called **Prediction RL** up to version 1.4.0: same program, same settings, same data.
 
 [Français](README.md) · **English**
 
 **Your chance to win, live, in Rocket League.** Free, no account, no ads.
 
-When each ranked match kicks off, Prediction RL reads who is in the match and computes your chance of winning
+When each ranked match kicks off, Rokka reads who is in the match and computes your chance of winning
 from your history (your form of the day, and that of the players you already met today). During the match, the probability moves with the score and the clock, shown on top
 of the game. At the end, the result is recorded automatically and the model learns from your games.
 
@@ -16,13 +18,13 @@ of the game. At the end, the result is recorded automatically and the model lear
 
 ## Install
 
-1. Download `PredictionRL-Setup-x.y.z.exe` from **[predictionrl.com](https://predictionrl.com)**: the site only serves
+1. Download `PredictionRL-Setup-x.y.z.exe` from **[rokkagg.com](https://rokkagg.com)**: the site only serves
    an installer whose publisher signature has been checked. It is also in the [Releases](../../releases/latest).
-   Never install a Prediction RL received any other way.
+   Never install a Rokka received any other way.
 2. Run it. Windows may show **"Windows protected your PC"**: the app isn't code-signed (a certificate costs money,
    like for many free tools, BakkesMod included). Click **More info → Run anyway**. Every installer comes with its SHA-256
    checksum (`.sha256`) and is signed by the publisher (`.sig`): the installed program refuses any update without that signature.
-3. That's it. Like BakkesMod, **launch Prediction RL before playing** (desktop shortcut or Start menu): its icon
+3. That's it. Like BakkesMod, **launch Rokka before playing** (desktop shortcut or Start menu): its icon
    appears next to the clock, it waits for Rocket League in the background and updates itself (when the game is
    closed). It can also start with Windows (right-click the icon).
 
@@ -30,14 +32,14 @@ On first launch it enables the game's Stats API (if Rocket League was already op
 
 ## How to use
 
-Launch Prediction RL, then a match: nothing else to do.
+Launch Rokka, then a match: nothing else to do.
 
 | | |
 |---|---|
 | **Icon next to the clock** | click: menu; right-click: start with Windows, help, copy diagnostics, quit. The tooltip shows whether the game is detected. Windows 11 first hides it under the "^" arrow: drag it to the taskbar to keep it visible |
-| **Overlay** | a ring with the live probability during matches and, under it, the reason for its latest move (shot, save, demo, scoring chance, last minute). It goes in one of the 9 screen zones (“Place” button in the menu) |
+| **Overlay** | a ring cut in two (your part and theirs) with the live probability during matches and, under it, the reason for its latest move (“+4% Shot”, “−12% Goal danger”, “Last minute”). You place it in one of the 9 screen zones with the “Place” button in the menu (mouse, or keys 1 to 9; Enter confirms, Esc cancels) |
 | **Notifications** | a capsule at the top left that fades by itself: launch, update found, ready, installed |
-| **F2** (F3 if BakkesMod is installed) | menu in Rocket League colors: match details (players, form of the day, why), overlay, settings, updates, language |
+| **F2** (F3 if BakkesMod is installed) | menu: **Match** (players, form of the day, why), **Overlay** (place, size, opacity, what shows under the ring), **Prediction** (name, reactivity, models), **Application** (updates, language, startup, diagnostics) |
 | **Ctrl+Shift+O** | hide / show the overlay |
 
 **Display mode**: the overlay and the menu show in **windowed** or **borderless** mode. In *exclusive* fullscreen,
@@ -73,7 +75,7 @@ telemetry.
   Rocket League.
 - **Report a problem**: right-click the icon → "Copy diagnostics", then open an
   [issue](../../issues/new/choose) and paste it.
-- **Uninstall**: Windows Settings → Apps → Prediction RL. Your data stays in `%APPDATA%\PredictionRL` (delete the
+- **Uninstall**: Windows Settings → Apps → Rokka. Your data stays in `%APPDATA%\PredictionRL` (delete the
   folder to erase everything).
 
 ## License
