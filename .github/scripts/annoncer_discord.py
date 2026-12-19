@@ -40,7 +40,7 @@ SEPARATEUR_ANGLAIS = "\n**English**\n"
 # un message en composants V2 accepte 4000 caractères de texte EN TOUT : 1600 par langue laisse la place du titre et de la mention
 LIMITE_DESCRIPTION = 1600
 COMPOSANTS_V2 = 1 << 15
-ORANGE = 0xFF8A3D
+MARQUE = 0xC05CF0           # le milieu du dégradé violet -> rose, comme tous les cadres du serveur
 BANNIERE = "assets/banniere-news.gif"
 AGENT = "PredictionRL-annonces"
 
@@ -164,7 +164,7 @@ def charge(version, fr, en, lien, site=None, role=None, banniere=None):
     def bouton(libelle, adresse):
         return {"type": 2, "style": 5, "label": libelle, "url": adresse}
 
-    titre = (f"## Prediction RL {version} is out · est sortie\n"     # anglais puis français, comme tout le Discord (10/12/2026)
+    titre = (f"## Rokka {version} is out · est sortie\n"     # anglais puis français, comme tout le Discord (10/12/2026)
              "Updates itself once Rocket League is closed.\n"
              "Se met à jour tout seul dès que Rocket League est fermé.")
     if role:      # le rôle « Release notifications » n'est pas mentionnable par les membres : seul ce message le prévient
@@ -182,7 +182,7 @@ def charge(version, fr, en, lien, site=None, role=None, banniere=None):
     if boutons:
         cadre.append({"type": 1, "components": boutons})
     mentions = {"parse": [], "roles": [role]} if role else {"parse": []}
-    return {"flags": COMPOSANTS_V2, "components": [{"type": 17, "accent_color": ORANGE, "components": cadre}],
+    return {"flags": COMPOSANTS_V2, "components": [{"type": 17, "accent_color": MARQUE, "components": cadre}],
             "allowed_mentions": mentions}
 
 
