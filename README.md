@@ -18,7 +18,7 @@ jeu. À la fin, le résultat est noté tout seul et le modèle apprend de tes ga
 
 ## Installation
 
-1. Télécharge `PredictionRL-Setup-x.y.z.exe` depuis **[rokkagg.com](https://rokkagg.com)** : le site ne sert
+1. Télécharge `Rokka-Setup-x.y.z.exe` depuis **[rokkagg.com](https://rokkagg.com)** : le site ne sert
    qu'un installateur dont la signature de l'éditeur est vérifiée. Il est aussi dans les [Releases](../../releases/latest).
    N'installe jamais un Rokka reçu par un autre chemin.
 2. Lance-le. Windows peut afficher **« Windows a protégé votre ordinateur »** : le programme n'est pas signé
@@ -40,7 +40,7 @@ Lance Rokka, puis une partie : rien d'autre à faire.
 | **Icône près de l'horloge** | clic : menu ; clic droit : démarrer avec Windows, aide, copier le diagnostic, quitter. L'info-bulle dit si le jeu est détecté. Windows 11 la range d'abord dans la flèche « ^ » : glisse-la dans la barre pour la garder visible |
 | **Overlay** | un anneau coupé en deux (ta part et celle d'en face) avec la proba en direct pendant les matchs et, dessous, la raison de son dernier mouvement (« +4 % Tir », « −12 % Danger de but », « Dernière minute »). Tu le poses dans l'une des 9 zones de l'écran avec le bouton « Placer » du menu (souris, ou touches 1 à 9 ; Entrée valide, Échap annule) |
 | **Notifications** | une capsule en haut à gauche, qui disparaît seule : lancement, mise à jour trouvée, prête, installée |
-| **F2** (F3 si BakkesMod est installé) | menu : **Match** (joueurs, forme du jour, pourquoi), **Overlay** (place, taille, opacité, ce qui s'affiche sous l'anneau), **Prédiction** (pseudo, réactivité, modèles), **Application** (mises à jour, langue, démarrage, diagnostic) |
+| **F2** (F3 si BakkesMod est installé) | menu : **Match** (joueurs, forme du jour, pourquoi ; dès le coup d'envoi, le tableau du match : qui a fait quoi et qui a le plus pesé), **Overlay** (place, taille, opacité, ce qui s'affiche sous l'anneau), **Prédiction** (pseudo, réactivité, modèles), **Application** (mises à jour, langue, démarrage, diagnostic) |
 | **Ctrl+Maj+O** | masquer / afficher l'overlay |
 
 **Mode d'affichage** : l'overlay et le menu s'affichent en **fenêtré** ou **plein écran fenêtré**. En plein écran
