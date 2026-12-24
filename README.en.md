@@ -18,7 +18,7 @@ of the game. At the end, the result is recorded automatically and the model lear
 
 ## Install
 
-1. Download `PredictionRL-Setup-x.y.z.exe` from **[rokkagg.com](https://rokkagg.com)**: the site only serves
+1. Download `Rokka-Setup-x.y.z.exe` from **[rokkagg.com](https://rokkagg.com)**: the site only serves
    an installer whose publisher signature has been checked. It is also in the [Releases](../../releases/latest).
    Never install a Rokka received any other way.
 2. Run it. Windows may show **"Windows protected your PC"**: the app isn't code-signed (a certificate costs money,
@@ -39,7 +39,7 @@ Launch Rokka, then a match: nothing else to do.
 | **Icon next to the clock** | click: menu; right-click: start with Windows, help, copy diagnostics, quit. The tooltip shows whether the game is detected. Windows 11 first hides it under the "^" arrow: drag it to the taskbar to keep it visible |
 | **Overlay** | a ring cut in two (your part and theirs) with the live probability during matches and, under it, the reason for its latest move (“+4% Shot”, “−12% Goal danger”, “Last minute”). You place it in one of the 9 screen zones with the “Place” button in the menu (mouse, or keys 1 to 9; Enter confirms, Esc cancels) |
 | **Notifications** | a capsule at the top left that fades by itself: launch, update found, ready, installed |
-| **F2** (F3 if BakkesMod is installed) | menu: **Match** (players, form of the day, why), **Overlay** (place, size, opacity, what shows under the ring), **Prediction** (name, reactivity, models), **Application** (updates, language, startup, diagnostics) |
+| **F2** (F3 if BakkesMod is installed) | menu: **Match** (players, form of the day, why; from kickoff, the match table: who did what and who weighed the most), **Overlay** (place, size, opacity, what shows under the ring), **Prediction** (name, reactivity, models), **Application** (updates, language, startup, diagnostics) |
 | **Ctrl+Shift+O** | hide / show the overlay |
 
 **Display mode**: the overlay and the menu show in **windowed** or **borderless** mode. In *exclusive* fullscreen,
