@@ -122,7 +122,7 @@ def release_signee(env, version, ouvrir=urllib.request.urlopen):
     depot, tag = env.get("GITHUB_REPOSITORY", "").strip(), env.get("TAG", "").strip()
     if not (re.fullmatch(r"[A-Za-z0-9._-]+/[A-Za-z0-9._-]+", depot) and re.fullmatch(r"v?[0-9A-Za-z.-]+", tag)):
         return False
-    nom = f"PredictionRL-Setup-{version}.exe"
+    nom = f"Rokka-Setup-{version}.exe"
     base = f"https://github.com/{depot}/releases/download/{tag}/{nom}"
     try:
         lus = []
