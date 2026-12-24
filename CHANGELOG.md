@@ -5,6 +5,60 @@ Chaque version publiée a sa section ici. Elle sert à la fois de notes de versi
 Neutre, en français comme en anglais (ni « tu », ni « vous », ni « you » : un test le garde) et courte : une puce, une ligne.
 La partie anglaise de chaque section vient après la ligne `<!-- en -->`.
 
+## 1.6.0
+
+**Nouveau**
+- Menu F2, page Match : un tableau dit qui a fait quoi, en direct puis à la fin du match.
+- Impact : de combien de points les actions de chaque joueur ont fait bouger la chance de gagner, et le meilleur joueur.
+- Pour les deux équipes : possession, balle dans le camp d'en face, tirs, et le but le plus rapide.
+- « Match précédent » : le tableau du dernier match classé reste lisible après l'avoir quitté.
+
+**Amélioré**
+- L'anneau réagit aux occasions dès la première partie classée, au lieu d'en attendre une cinquantaine.
+- Davantage de buts vus venir : la balle est suivie entre deux touches.
+- L'anneau suit chaque action sans attendre, et son chiffre ne tremble plus.
+- L'étiquette de pression arrive plus tôt et se trompe moins souvent.
+- La part des adversaires est en gris dans l'anneau et le menu : celle du joueur ressort mieux.
+- Menu F2 un peu plus haut par défaut, pour tout voir sans défiler.
+- Le programme s'appelle désormais Rokka.exe, et l'installateur Rokka-Setup.
+
+**Corrigé**
+- Marquer ne fait plus redescendre le chiffre de l'anneau : il montait trop haut pendant l'occasion.
+- Un but ne compte plus deux fois pendant un instant.
+- Un replay enregistré, regardé dans le jeu, n'est plus pris pour un match.
+- Au démarrage, le résultat des parties restées en attente est retrouvé sans se tromper de score.
+
+**À savoir**
+- Une version plus ancienne ne trouve pas celle-ci toute seule : la télécharger une fois sur rokkagg.com.
+- Historique et réglages sont conservés. Un raccourci épinglé à la barre des tâches est à refaire.
+
+<!-- en -->
+
+**New**
+- F2 menu, Match page: a table shows who did what, live and then at the end of the match.
+- Impact: how many points each player's actions moved the chance of winning, and the best player.
+- For both teams: possession, ball in the other half, shots, and the fastest goal.
+- “Previous match”: the table of the last ranked match stays readable after leaving it.
+
+**Improved**
+- The ring reacts to goal chances from the very first ranked match, instead of waiting for about fifty.
+- More goals seen coming: the ball is tracked between two touches.
+- The ring follows every play without delay, and its number no longer flickers.
+- The pressure label comes earlier and is wrong less often.
+- The opponents' part is grey in the ring and the menu: the player's own part stands out more.
+- F2 menu slightly taller by default, to see everything without scrolling.
+- The program file is now Rokka.exe, and the installer Rokka-Setup.
+
+**Fixed**
+- Scoring no longer makes the number in the ring drop: it used to climb too high during the goal chance.
+- A goal no longer counts twice for a moment.
+- A saved replay watched in the game is no longer taken for a match.
+- At startup, the result of matches left pending is recovered without getting the score wrong.
+
+**Good to know**
+- An older version does not find this one by itself: it needs to be downloaded once from rokkagg.com.
+- History and settings are kept. A shortcut pinned to the taskbar needs to be pinned again.
+
 ## 1.5.0
 
 **Changé**
